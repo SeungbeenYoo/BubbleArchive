@@ -80,7 +80,8 @@
 
 - 기록과 첨부 파일은 **로그인한 나만 읽고 쓸 수 있는 공간**에 저장해요.
 - 링크를 다른 사람이 받아도 **내 기록은 보이지 않아요.**
-- 웹 버전은 Supabase의 행 단위 보안(RLS)과 **비공개 파일 저장소**를 써요.
+- 홈페이지 체험판은 기록을 **내 브라우저 안에만** 저장하고 서버로 보내지 않아요.
+- 이전 웹 버전은 Supabase의 행 단위 보안(RLS)과 **비공개 파일 저장소**를 써요.
 
 ## 휴대폰에서도 잘 보여요
 
@@ -99,16 +100,18 @@
 ## 개발 안내
 
 <details>
-<summary><b>두 가지 버전</b></summary>
+<summary><b>세 가지 버전</b></summary>
 
-| 구분 | 웹 버전 (루트 폴더) | Claude 버전 (`claude-artifact/`) |
-| --- | --- | --- |
-| 실행 위치 | GitHub Pages 등 정적 호스팅 | Claude 아티팩트 안 (Claude 런타임 필요) |
-| 저장소 | Supabase DB + 비공개 Storage | 아티팩트 DB · 파일 저장소 (본인만) |
-| AI 기능 | — (로드맵) | 자동 분류 · 문서 변환 · 자소서 초안 |
-| 화면 | 버블 아카이브 + 배경화면 모드 | 홈 · 버블 아카이브 · 자소서 스튜디오 · 커리어 라운지 |
+| 구분 | 홈페이지 (루트 `index.html`) | Claude 버전 (`claude-artifact/`) | 이전 웹 버전 (`legacy-supabase/`) |
+| --- | --- | --- | --- |
+| 화면 | 오늘의 최신 화면 (README 캡처와 같아요) | 최신 화면과 같아요 | 첫 버전 버블 화면 + 배경화면 모드 |
+| 실행 위치 | GitHub Pages · 아무 브라우저 | Claude 아티팩트 안 | GitHub Pages + Supabase |
+| 저장소 | **체험판:** 이 브라우저(localStorage · IndexedDB) | 아티팩트 DB · 파일 저장소 (본인만) | Supabase DB + 비공개 Storage |
+| AI 기능 | — (Claude 버전에서 동작) | 자동 분류 · 문서 변환 · 자소서 초안 | — |
 
-README의 캡처는 Claude 버전 화면이에요. `claude-artifact/index.html`은 Claude 런타임(`window.claude`)에서 저장과 AI 기능이 동작해서, 일반 브라우저로 열면 화면만 보여요.
+홈페이지를 처음 열면 **예시 기록 30개**가 들어 있어요. 기록을 올리거나 고치면 그 브라우저에만 저장되고, 왼쪽 아래 **처음 상태로** 버튼으로 되돌릴 수 있어요.
+
+루트 `index.html`과 `claude-artifact/index.html`은 같은 화면이에요. 루트 파일에만 **체험판 저장소**(Claude가 없을 때 브라우저에 저장하는 코드)가 맨 위에 더 들어 있어요.
 
 </details>
 
@@ -116,12 +119,15 @@ README의 캡처는 Claude 버전 화면이에요. `claude-artifact/index.html`�
 <summary><b>폴더 구성</b></summary>
 
 ```
-├── index.html              웹 버전 (화면 + 동작)
-├── config.js               Supabase 주소 · 공개 키
-├── supabase/setup.sql      테이블 · RLS · 비공개 버킷 생성
+├── index.html              홈페이지 (최신 화면 + 체험판 저장소)
 ├── claude-artifact/
-│   └── index.html          Claude 버전 (홈 · AI 분류 · 자소서 스튜디오 · 커리어 라운지)
+│   └── index.html          Claude 버전 (AI 분류 · 자소서 스튜디오 포함)
+├── legacy-supabase/        이전 웹 버전
+│   ├── index.html
+│   ├── config.js           Supabase 주소 · 공개 키
+│   └── supabase/setup.sql  테이블 · RLS · 비공개 버킷 생성
 ├── docs/                   README에 쓰는 캡처 이미지
+├── .nojekyll               GitHub Pages가 파일을 그대로 올리게 하는 설정
 └── .gitignore
 ```
 
@@ -130,17 +136,24 @@ HTML, CSS, JavaScript로만 만들어서 설치나 빌드가 필요 없어요. T
 </details>
 
 <details>
-<summary><b>웹 버전 설치 (Supabase)</b></summary>
+<summary><b>이전 웹 버전 설치 (Supabase)</b></summary>
 
-`config.js`를 수정하지 않으면 브라우저에만 저장되는 **데모 모드**로 동작해요.
+`legacy-supabase/config.js`를 수정하지 않으면 브라우저에만 저장되는 **데모 모드**로 동작해요.
 
 1. [supabase.com](https://supabase.com)에서 New project를 만들어요 (Region: Northeast Asia (Seoul)).
-2. SQL Editor에 `supabase/setup.sql` 전체를 붙여넣고 Run을 눌러요.
+2. SQL Editor에 `legacy-supabase/supabase/setup.sql` 전체를 붙여넣고 Run을 눌러요.
 3. Authentication → Users → Add user로 내 계정을 만들고 (*Auto Confirm User* 체크), *Allow new users to sign up*은 꺼요.
-4. Project Settings → API Keys의 **Project URL**과 **anon(publishable) key**를 `config.js`에 넣어요.
-5. **Settings > Pages**에서 Source를 **Deploy from a branch**, 브랜치 **main**, 폴더 **/ (root)** 로 설정해요.
+4. Project Settings → API Keys의 **Project URL**과 **anon(publishable) key**를 `legacy-supabase/config.js`에 넣어요.
+5. 배포 후 `https://seungbeenyoo.github.io/BubbleArchive/legacy-supabase/` 에서 열 수 있어요.
 
 ⚠️ `service_role`(secret) 키는 절대 `config.js`에 넣지 마세요.
+
+</details>
+
+<details>
+<summary><b>배포하기</b></summary>
+
+`main` 브랜치에 올리면 GitHub Pages가 자동으로 반영해요. 처음 한 번은 **Settings > Pages**에서 Source를 **Deploy from a branch**, 브랜치를 **main**, 폴더를 **/ (root)** 로 설정해야 해요.
 
 </details>
 
@@ -160,7 +173,7 @@ python3 -m http.server 8000
 
 | 한계 | 지금은 | 다음에는 |
 | --- | --- | --- |
-| AI 기능은 Claude 버전에서만 동작 | 웹 버전은 파일명으로 유형·연도 추측 | Supabase Edge Function에 키를 두고 서버에서 AI 호출 |
+| AI 기능은 Claude 버전에서만 동작 | 홈페이지 체험판은 직접 유형·연도 입력 | Supabase Edge Function에 키를 두고 서버에서 AI 호출 |
 | Supabase 무료 플랜은 1주 미사용 시 정지 | 대시보드에서 Restore | 주기 실행(keep-alive) 또는 유료 전환 |
 | 파일 용량 (총 1GB · 파일당 50MB) | 큰 파일은 업로드 전 안내 | 업로드 전 자동 압축, 링크형 첨부 |
 | 여러 기기 동시 수정 | 마지막 저장 우선 | 실시간 구독 + 충돌 안내 |
