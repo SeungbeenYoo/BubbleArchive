@@ -11,7 +11,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-D6E6FF?style=flat-square&logo=supabase&logoColor=141A2E)
 ![Claude](https://img.shields.io/badge/Claude_AI-D6E6FF?style=flat-square&logo=anthropic&logoColor=141A2E)
 
-<a href="https://seungbeenyoo.github.io/BubbleArchive/"><img src="docs/home.jpg" width="100%" alt="버블 아카이브 첫 화면. 홀로그램 빛이 도는 3D 거품 덩어리와 버블 아카이브 제목"></a>
+<a href="https://seungbeenyoo.github.io/BubbleArchive/"><img src="docs/home.jpg" width="100%" alt="버블 아카이브 첫 화면. 하늘빛 배경 위 유리 알약 메뉴, 유형 아이콘이 든 3D 방울 덩어리와 버블 아카이브 제목"></a>
 
 </div>
 
