@@ -611,7 +611,6 @@ html body :is(#home .gnav,#topbar .gnav,#gnavArc) .dd .seg{display:flex;flex-dir
 html body :is(#home .gnav,#topbar .gnav,#gnavArc) .dd .seg button.on{background:#eef5ff;color:#2f6bff}
 html body :is(#home .gnav,#topbar .gnav,#gnavArc) .dd [hidden]{display:none}
 @media (max-width:1320px){html body :is(#home .gnav,#topbar .gnav,#gnavArc) .mi>button{padding:0 16px;font-size:14px}}
-@media (max-width:1100px){html body #topbar .gnav .mi:first-child{display:none}}
 html body #gnavArc.mob{position:fixed;left:8px;right:8px;bottom:12px;margin:0;justify-content:space-between;z-index:70}
 html body #gnavArc.mob .mi:first-child{display:none}
 html body #gnavArc.mob .mi>button{padding:0 12px;font-size:13px}
@@ -624,23 +623,43 @@ html body #gnavArc.mob .dd::before{top:auto;bottom:-14px}
 body:not([data-route="archive"]) #gnavArc.mob{display:none}
 @media (max-width:760px){body[data-route="archive"] #stage{bottom:84px!important}}
 
-/* ===== 크기 맞춤: 가운데 1180px 틀 (머리글 · 첫 화면 · 구역) ===== */
-html body #home{--wrap:1180px;--gut:max(24px,calc((100vw - var(--wrap)) / 2))}
-html body #home .hbar{padding-left:var(--gut);padding-right:var(--gut)}
+/* ===== 크기 맞춤 (카노 기준): 머리글은 화면 가득, 첫 화면은 한 화면, 구역은 1180px ===== */
+html body #home{--wrap:1180px}
+html body #home .hbar,html body.campus header#topbar{position:relative;height:72px;box-sizing:border-box;padding:0 max(24px,3vw);gap:clamp(10px,1.2vw,18px)}
 html body #home .hwrap{max-width:var(--wrap);box-sizing:content-box}
-html body #landing .lp-hero{min-height:min(calc(100vh - 72px),900px);display:flex;flex-direction:column;justify-content:center}
-html body #landing .lp-inner{width:100%;max-width:var(--wrap);box-sizing:border-box;padding:24px 0 48px;margin:0 auto;gap:clamp(16px,3vw,48px);flex-wrap:nowrap}
-html body #landing .lp-vis{flex:1 1 0;max-height:none;aspect-ratio:1.05;max-width:600px}
+/* 메뉴 막대는 어느 화면에서나 같은 자리 */
+@media (min-width:761px){
+  html body :is(#home .gnav,#topbar .gnav,#gnavArc){margin:0 0 0 clamp(12px,2vw,28px);flex:none}
+  html body :is(#home .gnav,#topbar .gnav,#gnavArc) .mi>button{min-height:44px;padding:0 clamp(14px,1.5vw,22px);font-size:15px}
+}
+@media (min-width:1240px){
+  html body :is(#home .gnav,#topbar .gnav,#gnavArc){position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0}
+}
+/* 홈 뒷배경: 내려도 하늘빛이 그대로 */
+html body #home{background:radial-gradient(60% 50% at 18% 22%,rgba(196,238,244,.9) 0,rgba(196,238,244,0) 70%),radial-gradient(50% 45% at 88% 70%,rgba(214,222,255,.85) 0,rgba(214,222,255,0) 70%),linear-gradient(180deg,#d2eef3 0%,#e2f3f8 40%,#e9f0fc 75%,#eef0fb 100%)}
+html body #home .hbar{background:rgba(255,255,255,.72)}
+html body #landing .lp-hero{background:transparent;min-height:min(calc(100vh - 72px),1080px);min-height:min(calc(100svh - 72px),1080px);display:flex;flex-direction:column;justify-content:center}
+html body #landing .lp-inner{width:100%;max-width:min(1440px,94vw);box-sizing:border-box;padding:clamp(16px,3vh,40px) max(24px,3vw) clamp(24px,4vh,56px);margin:0 auto;gap:clamp(16px,3vw,64px);flex-wrap:nowrap}
+html body #landing .lp-vis{flex:1.15 1 0;max-height:none;aspect-ratio:1.05;max-width:min(820px,76vh)}
 html body #landing .lp-copy{flex:1 1 0;min-width:0}
-html body #landing .lp-title{font-size:clamp(48px,6.2vw,88px)}
-html body #landing .lp-big{left:var(--gut);right:auto;top:clamp(30px,6vh,70px);font-size:clamp(70px,11vw,170px)}
-html body #landing .lp-big span{padding-left:clamp(90px,18vw,300px)}
+html body #landing .lp-kick{font-size:clamp(20px,min(1.9vw,3.2vh),34px)}
+html body #landing .lp-title{font-size:clamp(44px,min(5.4vw,10vh),104px);white-space:nowrap}
+html body #landing .lp-desc{font-size:clamp(15px,min(1.15vw,2vh),21px);margin-top:clamp(16px,2.6vh,30px)}
+html body #landing .lp-btns{margin-top:clamp(22px,4vh,44px);gap:12px}
+html body #landing .lp-btns button{min-height:clamp(48px,6vh,60px);padding:0 clamp(22px,1.6vw,30px);font-size:clamp(14.5px,1.05vw,18px)}
+html body #landing .lp-big{left:max(24px,3vw);right:auto;top:clamp(20px,5vh,70px);font-size:clamp(70px,min(12vw,20vh),220px)}
+html body #landing .lp-big span{padding-left:clamp(90px,20vw,420px)}
 html body #landing .lp-sec,html body #landing .lp-rows,html body #landing .lp-nums,html body #landing .lp-best{max-width:var(--wrap);padding-left:0;padding-right:0;box-sizing:content-box;margin-left:auto;margin-right:auto}
+html body #landing .lp-sec:first-of-type{padding-top:clamp(24px,4vw,56px)}
 html body #landing .lp-nums-note{max-width:var(--wrap);padding:0}
 html body #landing .lp-band .in{max-width:var(--wrap);padding-left:0;padding-right:0}
-@media (max-width:1228px){html body #landing .lp-sec,html body #landing .lp-rows,html body #landing .lp-nums,html body #landing .lp-best,html body #landing .lp-nums-note{padding-left:24px;padding-right:24px}#landing .lp-inner{padding-left:24px;padding-right:24px}}
-@media (max-width:860px){html body #landing .lp-inner{flex-wrap:wrap}#landing .lp-vis{flex-basis:100%;max-width:440px;margin:0 auto}#landing .lp-copy{flex-basis:100%}#landing .lp-hero{min-height:auto}}
+@media (max-width:1228px){html body #landing .lp-sec,html body #landing .lp-rows,html body #landing .lp-nums,html body #landing .lp-best,html body #landing .lp-nums-note{padding-left:24px;padding-right:24px}}
+@media (max-width:860px){html body #landing .lp-inner{flex-wrap:wrap}html body #landing .lp-vis{flex-basis:100%;max-width:440px;margin:0 auto}html body #landing .lp-copy{flex-basis:100%}html body #landing .lp-hero{min-height:auto}}
 
+html body :is(#topbar,#home .hbar) .lockup{gap:8px;flex:none}
+html body #home .hbar .hav{margin-left:auto}
+html body #topbar .right{margin-left:auto}
+@media (min-width:761px) and (max-width:1239px){html body #topbar .right #search{width:clamp(120px,14vw,200px)}}
 @media (max-width:760px){html body #home .gnav{display:none}}
 
 @media (max-width:440px){html body .lockup{gap:5px}html body .lockup b{font-size:17px}html body .lockup .mk{width:24px;height:21px}html body .lockup .yu{height:16px}html body .lockup .sep{height:16px;margin:0 3px}}
