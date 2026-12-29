@@ -1,290 +1,182 @@
 <div align="center">
 
-  <h1>🫧 Bubble Archive (버블 아카이브)</h1>
-  <h3><font color="#6B7BFF">"흩어진 대학생활 기록, 버블 하나에 띄워 한눈에!"</font></h3>
-  <p>자소서 · 수상 · 대외활동 · 자격증 · 어학 · 프로젝트 기록을 연도별·유형별 버블로 정리하고, 쌓인 기록으로 자소서 초안까지 돕는 진로·취업 아카이브</p>
+# 🫧 버블 아카이브
 
-  <br>
+### 흩어진 대학생활 기록, 버블 하나에 모으자!
 
-  <a href="https://seungbeenyoo.github.io/BubbleArchive/">
-    <img src="images/demo.jpg" alt="Bubble Archive Demo Page" width="100%">
-  </a>
-  <p>▲ <b>위 이미지를 클릭하면 실제 배포된 <u>[버블 아카이브 웹사이트]</u>로 이동합니다.</b></p>
+자소서·수상·대외활동·자격증·어학·프로젝트 기록을 **연도와 유형별 버블**로 정리하고,<br>
+쌓인 기록으로 **자소서 초안**까지 이어 주는 **진로취업 아카이브**입니다.
 
-  <br>
+[![홈페이지 보기](https://img.shields.io/badge/홈페이지_보기-2F6BFF?style=for-the-badge)](https://seungbeenyoo.github.io/BubbleArchive/)
+[![문의하기](https://img.shields.io/badge/문의하기-141A2E?style=for-the-badge)](mailto:beeny_45@naver.com)
 
-  <p>
-    <img src="https://img.shields.io/badge/Service-Bubble%20Archive-7B8CFF?style=for-the-badge" alt="Service"/>
-    <img src="https://img.shields.io/badge/Domain-Career%20%2F%20Archive-green?style=for-the-badge" alt="Domain"/>
-    <img src="https://img.shields.io/badge/AI-Auto%20Classify%20%2F%20Draft-ff8fb1?style=for-the-badge" alt="AI"/>
-    <img src="https://img.shields.io/badge/Platform-Web%20%2F%20macOS%20Wallpaper-orange?style=for-the-badge" alt="Platform"/>
-  </p>
+![HTML5](https://img.shields.io/badge/HTML5-D6E6FF?style=flat-square&logo=html5&logoColor=141A2E)
+![CSS](https://img.shields.io/badge/CSS-D6E6FF?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-D6E6FF?style=flat-square&logo=javascript&logoColor=141A2E)
+![Three.js](https://img.shields.io/badge/Three.js_r160-D6E6FF?style=flat-square&logo=threedotjs&logoColor=141A2E)
+![Supabase](https://img.shields.io/badge/Supabase-D6E6FF?style=flat-square&logo=supabase&logoColor=141A2E)
+![Claude](https://img.shields.io/badge/Claude_AI-D6E6FF?style=flat-square&logo=anthropic&logoColor=141A2E)
+
+<a href="https://seungbeenyoo.github.io/BubbleArchive/"><img src="docs/home.jpg" width="100%" alt="버블 아카이브 첫 화면. 홀로그램 빛이 도는 3D 거품 덩어리와 버블 아카이브 제목"></a>
 
 </div>
 
-<hr>
+## 왜 버블 아카이브인가요?
 
-<h2>📌 Project Overview (프로젝트 개요)</h2>
+경험이 없어서가 아니라, 필요할 때 **어디 뒀는지 몰라서** 못 씁니다.
 
-<p>
-  <b>Bubble Archive</b>는 대학생활 동안 폴더·메신저·메일 곳곳에 흩어져 있던 자기소개서, 대회·공모전 수상 자료, 대외활동 증빙, 자격증·어학 성적표, 프로젝트 기록을 <b>가운데 큰 버블에 넣기만 하면</b> 연도 → 유형 → 기록 순서의 버블로 정리해 주는 개인 아카이브 서비스입니다.
-  정리된 기록은 자소서를 쓸 때 다시 꺼내 쓰는 재료가 되고, 학교의 취업 지원 메뉴(추천채용·프로그램·상담·채용안내)와도 한 화면에서 이어집니다.
-</p>
+상장은 사진첩에, 자소서는 메일에, 활동 증빙은 메신저에 흩어져 있어서 자소서를 쓸 때마다 처음부터 다시 찾게 돼요. 졸업하고 나면 학교의 취업 지원과도 연결이 끊기고요. 버블 아카이브는 기록을 **한 곳에 모으고**, **다시 꺼내 쓰기 쉽게** 만듭니다.
 
-<ul>
-  <li><b>개발 기간</b>: 2026.11 - 진행 중</li>
-  <li><b>주요 대상</b>: 취업·대학원 준비를 앞두고 자소서와 활동 증빙을 한곳에 모아야 하는 대학생·졸업생</li>
-  <li><b>핵심 가치</b>: 자료 정리의 진입 장벽 최소화(드래그 한 번), 자소서에 필요한 경험을 빠르게 다시 찾기, 학교 지원 제도와의 연결</li>
-</ul>
+## 이렇게 정리해 드려요
 
-<hr>
+| 🫧 | 🤖 | ✍️ | 🧭 |
+| :---: | :---: | :---: | :---: |
+| **1. 버블에 놓기** | **2. AI가 정리** | **3. 자소서 초안** | **4. 학교 지원 연결** |
+| 파일을 가운데 버블에<br>끌어다 놓기만 해요 | 유형·연도를 나누고<br>PDF·Markdown으로 바꿔요 | 문항을 넣으면 맞는 경험으로<br>글자 수에 맞춰 써요 | 추천채용·상담·채용안내를<br>한 곳에서 바로 열어요 |
 
-<h2>🏆 Competition (참가 대회)</h2>
+<img src="docs/features.jpg" width="100%" alt="기능 소개: 한눈에 보는 버블 지도, 파일만 놓으면 AI가 정리">
 
-<table>
-  <tbody>
-    <tr><td><b>대회명</b></td><td>2026 바이브코딩 경진대회 (AI x CODING FESTIVAL 2026)</td></tr>
-    <tr><td><b>주관</b></td><td>영남대학교 학생성공처 진로취업지원팀</td></tr>
-    <tr><td><b>공모 주제</b></td><td>미취업 졸업생 관리시스템 구축</td></tr>
-    <tr><td><b>참가 형태</b></td><td>팀 (2명 ~ 5명)</td></tr>
-    <tr><td><b>사전교육</b></td><td>2027.01.04 ~ 01.08 (바이브코딩 실무교육, 총 30시간)</td></tr>
-    <tr><td><b>프로젝트 수행</b></td><td>2027.01.11 ~ 01.29 (3주, 현직 개발자 코칭 팀당 4회)</td></tr>
-    <tr><td><b>최종 성과발표회</b></td><td>2027년 2월 첫째 주</td></tr>
-  </tbody>
-</table>
+## 연도별·유형별로 찾아요
 
-<hr>
+<img src="docs/browse.jpg" width="100%" alt="연도 칩, 유형 원 아이콘, 조건에 맞는 기록 카드가 가로로 넘어가는 화면">
 
-<h2>🧩 Two Versions (두 가지 버전)</h2>
+연도 칩(전체·2026·2025…)과 유형 원 아이콘(자소서·수상·대회·대외활동…)을 고르면 맞는 기록 카드만 넘겨 볼 수 있어요. **"이 묶음 버블로 보기"** 를 누르면 아카이브에서 그 묶음이 바로 확대돼요.
 
-<p>이 저장소에는 같은 아이디어로 만든 두 가지 버전이 들어 있습니다.</p>
+## 버블 지도
 
 <table>
-  <thead>
-    <tr><th align="left">구분</th><th align="left">웹 버전 (루트 폴더)</th><th align="left">Claude 버전 (<code>claude-artifact/</code>)</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><b>실행 위치</b></td><td>GitHub Pages 등 아무 정적 호스팅</td><td>Claude 아티팩트 안 (Claude 런타임 필요)</td></tr>
-    <tr><td><b>저장소</b></td><td>Supabase DB + 비공개 Storage</td><td>Claude 아티팩트 DB · 파일 저장소 (본인만)</td></tr>
-    <tr><td><b>AI 기능</b></td><td>— (로드맵)</td><td>자동 분류 · 문서 변환 · 자소서 초안</td></tr>
-    <tr><td><b>화면 구성</b></td><td>버블 아카이브 + 배경화면 모드</td><td>홈(3개 섹션) · 버블 아카이브 · 자소서 스튜디오 · 커리어 라운지</td></tr>
-  </tbody>
+<tr>
+<td width="50%"><img src="docs/archive.jpg" alt="연도 버블 둘레에 유형 버블과 기록 버블이 펼쳐진 아카이브 화면"></td>
+<td width="50%"><img src="docs/focus.jpg" alt="2026년 묶음만 크게 확대된 포커스 화면"></td>
+</tr>
+<tr>
+<td align="center"><b>전체 보기</b> · 연도 → 유형 → 기록 3단계 버블</td>
+<td align="center"><b>포커스 줌</b> · 연도 버블을 누르면 그 해만 확대</td>
+</tr>
 </table>
 
-<hr>
+- 유형마다 색이 있고, 중간 버블 오른쪽 위 **숫자 배지**로 기록 수를 보여 줘요.
+- 작은 버블을 다른 묶음으로 끌어다 놓으면 **분류가 바로 바뀌어요.**
+- 마우스를 움직이면 버블이 층마다 다르게 움직여 **깊이감**이 생겨요.
 
-<h2>✨ Key Features (주요 기능)</h2>
-
-<h4>🫧 버블 아카이브 (공통)</h4>
-<ol>
-  <li><b>드래그 앤 드롭 아카이빙</b>: 가운데 버블에 파일을 놓으면 유형(자소서·수상·자격증 등)과 연도를 자동으로 채움</li>
-  <li><b>3단계 버블 구조</b>: 연도 버블 → 유형별 중간 버블(자소서·수상·대회·대외활동·자격증·어학·프로젝트·기타) → 기록 버블 <i>(Claude 버전)</i></li>
-  <li><b>묶음 전환 & 재분류</b>: 연도별 / 유형별 / 내 카테고리로 전환, 작은 버블을 다른 묶음에 끌어다 놓으면 바로 재분류</li>
-  <li><b>상세 보기 & 검색</b>: 메모·태그·날짜 관리, 파일 미리보기·다운로드, 제목·태그·메모 통합 검색</li>
-  <li><b>인터랙티브 가이드 & 백업</b>: 첫 실행 시 예시 데이터로만 진행하는 가이드, 기록+첨부 파일 JSON 백업/복원</li>
-</ol>
-
-<h4>🤖 AI 기능 (Claude 버전)</h4>
-<ol>
-  <li><b>자동 분류</b>: 올린 파일의 내용을 읽고 유형·연도·제목·태그를 제안</li>
-  <li><b>자동 변환</b>: 상장·성적표 같은 이미지는 PDF로, 자소서 같은 문서(PDF·DOCX·TXT)는 Markdown으로 변환해 함께 저장</li>
-  <li><b>자소서 스튜디오</b>: 지원 문항을 넣으면 관련 기록을 찾아 주고, 저장된 Markdown만 읽어 초안을 작성 (토큰 절약)</li>
-</ol>
-
-<h4>🏠 홈 & 커리어 라운지 (Claude 버전)</h4>
-<ol>
-  <li><b>3개 섹션 홈</b>: 버블 아카이브 · 자소서 스튜디오 · 커리어 라운지가 3초마다 자연스럽게 넘어가며 미리보기 (마우스를 올리면 멈춤)</li>
-  <li><b>커리어 라운지</b>: 추천채용 · 진로취업 프로그램 · 컨설턴트 상담 · 채용안내 바로가기 (링크는 화면에서 직접 편집)</li>
-</ol>
-
-<br>
-
-<div align="center">
-  <img src="images/wallpaper.jpg" alt="Bubble Archive Wallpaper Mode" width="100%">
-  <p>▲ <b>배경화면 모드 (웹 버전)</b> — 평소에는 시계와 버블만 떠 있고, 기록은 Browsing Mode에서 추가·수정합니다.</p>
-</div>
-
-<hr>
-
-<h2>🔄 How It Works</h2>
-
-<pre><code>1. 파일 드롭  ──►  2. 유형·연도 자동 분류  ──►  3. 변환(PDF·MD) 후 저장  ──►  4. 연도 → 유형 → 기록 버블에 연결  ──►  5. 자소서 초안 · 커리어 라운지로 활용</code></pre>
-
-<hr>
-
-<h2>🛠 Tech Stack (기술 스택)</h2>
+## 메뉴와 커리어 라운지
 
 <table>
-  <thead>
-    <tr>
-      <th align="left">구분</th>
-      <th align="left">기술 스택</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Frontend</b></td>
-      <td><code>HTML</code> / <code>CSS</code> / <code>Vanilla JS</code> (단일 파일, 빌드 과정 없음), <code>SVG</code> 줄 애니메이션</td>
-    </tr>
-    <tr>
-      <td><b>Auth · DB · Storage (웹)</b></td>
-      <td><code>Supabase Auth</code>, <code>PostgreSQL</code> + <code>Row Level Security</code>, <code>Supabase Storage</code> (비공개 버킷)</td>
-    </tr>
-    <tr>
-      <td><b>Runtime · AI (Claude)</b></td>
-      <td><code>Claude Artifacts</code> (db · assets · sample · downloads · desktop 기능), Claude 기반 분류·초안 작성</td>
-    </tr>
-    <tr>
-      <td><b>Document</b></td>
-      <td><code>pdf.js</code> (PDF 텍스트 추출), <code>jsPDF</code> (이미지 → PDF), <code>mammoth</code> (DOCX → 텍스트)</td>
-    </tr>
-    <tr>
-      <td><b>Infrastructure</b></td>
-      <td><code>GitHub Pages</code> (정적 호스팅), <code>Plash</code> (macOS 웹 배경화면)</td>
-    </tr>
-  </tbody>
+<tr>
+<td width="50%"><img src="docs/menu.jpg" alt="유리 알약 메뉴에서 버블 아카이브 하위 메뉴가 펼쳐진 모습"></td>
+<td width="50%"><img src="docs/lounge.jpg" alt="추천채용, 진로취업 프로그램, 컨설턴트 상담, 채용안내 바로가기 4칸"></td>
+</tr>
+<tr>
+<td align="center"><b>홈 · 버블 아카이브 · 자소서 스튜디오 · 커리어 라운지</b><br>마우스를 올리면 하위 메뉴가 펼쳐져요</td>
+<td align="center"><b>커리어 라운지</b><br>학교 지원 메뉴 주소를 직접 넣어 관리해요</td>
+</tr>
 </table>
 
-<hr>
+## 쌓인 기록이 커리어가 돼요
 
-<h2>🚀 Getting Started (설치 방법)</h2>
+<img src="docs/stats.jpg" width="100%" alt="전체 기록, 올해 기록, 수상·대회 기록, 기록해 온 해를 큰 숫자로 보여 주고 대표 성과 카드를 보여 주는 화면">
 
-<h4>웹 버전</h4>
+## 내 기록은 이렇게 지켜요
 
-<blockquote>
-  <i><code>config.js</code>를 수정하지 않으면 Supabase 없이 브라우저에만 저장되는 <b>데모 모드</b>로 동작합니다.</i>
-</blockquote>
+- 기록과 첨부 파일은 **로그인한 나만 읽고 쓸 수 있는 공간**에 저장해요.
+- 링크를 다른 사람이 받아도 **내 기록은 보이지 않아요.**
+- 웹 버전은 Supabase의 행 단위 보안(RLS)과 **비공개 파일 저장소**를 써요.
 
-<ol>
-  <li><b>Supabase 프로젝트 생성</b>: <a href="https://supabase.com">supabase.com</a> → New project (Region: Northeast Asia (Seoul))</li>
-  <li><b>DB·보안 규칙 생성</b>: SQL Editor → <code>supabase/setup.sql</code> 전체 붙여넣고 Run</li>
-  <li><b>내 계정 만들기</b>: Authentication → Users → Add user (<i>Auto Confirm User</i> 체크) → Sign In / Providers에서 <i>Allow new users to sign up</i> 끄기</li>
-  <li><b>연결 정보 입력</b>: Project Settings → API Keys의 <b>Project URL</b>과 <b>anon(publishable) key</b>를 <code>config.js</code>에 입력</li>
-  <li><b>배포</b>: 이 저장소 Settings → Pages → Branch <code>main</code> / <code>(root)</code> 저장</li>
-  <li><b>배경화면 (선택)</b>: Plash → Add Website… 에 배포 주소 입력 → 처음 한 번만 Browsing Mode에서 로그인</li>
-</ol>
+## 휴대폰에서도 잘 보여요
 
-<h4>Claude 버전</h4>
+<img src="docs/mobile.jpg" width="100%" alt="휴대폰에서 본 버블 아카이브 홈과 아카이브 화면">
 
-<ol>
-  <li><code>claude-artifact/index.html</code>은 Claude 아티팩트 런타임(<code>window.claude</code>)에서 동작합니다. 일반 브라우저로 열면 저장·AI 기능이 동작하지 않습니다.</li>
-  <li>Claude에서 이 파일을 아티팩트로 게시하고, 페이지 기능으로 <code>db</code>(본인만 읽기·쓰기) · <code>user</code> · <code>assets</code> · <code>downloads</code> · <code>sample</code> · <code>desktop</code>을 선언하면 됩니다.</li>
-</ol>
+## 참가 대회
 
-<table>
-  <thead>
-    <tr><th align="left">데이터</th><th align="left">저장 위치</th><th align="left">접근 범위</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>화면 코드</td><td>GitHub (이 저장소)</td><td>공개 — 개인 정보 없음</td></tr>
-    <tr><td>기록 (제목·연도·메모·태그)</td><td>Supabase <code>records</code> 테이블 / 아티팩트 DB</td><td>로그인한 본인만</td></tr>
-    <tr><td>첨부 파일</td><td>Supabase Storage <code>archive</code> 버킷 / 아티팩트 파일 저장소</td><td>로그인한 본인만</td></tr>
-  </tbody>
-</table>
+| 항목 | 내용 |
+| --- | --- |
+| **대회명** | 2026 바이브코딩 경진대회 (AI x CODING FESTIVAL 2026) |
+| **주관** | 영남대학교 학생성공처 진로취업지원팀 |
+| **공모 주제** | 미취업 졸업생 관리시스템 구축 |
+| **참가 형태** | 팀 (2명 ~ 5명) |
+| **일정** | 사전교육 2027.01.04 ~ 01.08 · 프로젝트 수행 2027.01.11 ~ 01.29 · 최종 발표 2027년 2월 첫째 주 |
 
-<p>⚠️ <b><code>service_role</code> / secret 키는 절대 <code>config.js</code>에 넣지 마세요.</b> anon(publishable) 키는 공개를 전제로 만들어진 키이며, 데이터는 RLS 규칙이 보호합니다.</p>
+## 개발 안내
 
-<hr>
+<details>
+<summary><b>두 가지 버전</b></summary>
 
-<h2>⚠️ Known Limitations & Roadmap (한계점 및 해결 방안)</h2>
-<blockquote>
-  <i>프로토타입(MVP) 단계에서 확인된 기술적 한계점과 이를 단계적으로 극복하기 위한 로드맵입니다.</i>
-</blockquote>
+| 구분 | 웹 버전 (루트 폴더) | Claude 버전 (`claude-artifact/`) |
+| --- | --- | --- |
+| 실행 위치 | GitHub Pages 등 정적 호스팅 | Claude 아티팩트 안 (Claude 런타임 필요) |
+| 저장소 | Supabase DB + 비공개 Storage | 아티팩트 DB · 파일 저장소 (본인만) |
+| AI 기능 | — (로드맵) | 자동 분류 · 문서 변환 · 자소서 초안 |
+| 화면 | 버블 아카이브 + 배경화면 모드 | 홈 · 버블 아카이브 · 자소서 스튜디오 · 커리어 라운지 |
 
-<br>
+README의 캡처는 Claude 버전 화면이에요. `claude-artifact/index.html`은 Claude 런타임(`window.claude`)에서 저장과 AI 기능이 동작해서, 일반 브라우저로 열면 화면만 보여요.
 
-<h4>1. [Infra] Supabase 무료 플랜의 비활성 프로젝트 일시 정지</h4>
-<ul>
-  <li><b><code>현상 (Problem)</code></b>: 일주일간 사용이 없으면 프로젝트가 일시 정지되어 로그인·불러오기가 실패함.</li>
-  <li><b><code>원인 (Root Cause)</code></b>: 무료 플랜 정책상 비활성 프로젝트 자동 정지.</li>
-  <li><b><code>해결 방안 (Solution)</code></b>:
-    <ul>
-      <li><b>[단기 - MVP Stage]</b>: <i>배경화면 모드에서 3분마다 기록을 새로고침해 자연스럽게 사용 이력 유지, 정지 시 대시보드에서 Restore.</i></li>
-      <li><b>[장기 - Scale-up Stage]</b>: <i>GitHub Actions 주기 실행(keep-alive) 또는 유료 플랜 전환.</i></li>
-    </ul>
-  </li>
-</ul>
+</details>
 
-<hr>
+<details>
+<summary><b>폴더 구성</b></summary>
 
-<h4>2. [Storage] 파일 용량 한도 (총 1GB · 파일당 50MB)</h4>
-<ul>
-  <li><b><code>현상 (Problem)</code></b>: 발표 영상·고용량 포트폴리오는 업로드 불가, 장기적으로 총 용량 부족 가능.</li>
-  <li><b><code>원인 (Root Cause)</code></b>: Supabase 무료 플랜 스토리지 제한.</li>
-  <li><b><code>해결 방안 (Solution)</code></b>:
-    <ul>
-      <li><b>[단기 - MVP Stage]</b>: <i>50MB 초과 파일은 업로드 전 안내, 영상은 링크(YouTube·Drive)로 메모에 기록.</i></li>
-      <li><b>[장기 - Scale-up Stage]</b>: <i>업로드 전 PDF·이미지 자동 압축, 외부 링크형 첨부 타입 추가.</i></li>
-    </ul>
-  </li>
-</ul>
-
-<hr>
-
-<h4>3. [Storage] 한글 파일명 저장 제약</h4>
-<ul>
-  <li><b><code>현상 (Problem)</code></b>: <code>2026_자소서_최종.pdf</code>처럼 한글이 들어간 파일명을 그대로 저장 경로로 쓰면 업로드 실패.</li>
-  <li><b><code>원인 (Root Cause)</code></b>: Supabase Storage 객체 키의 비ASCII 문자 제한.</li>
-  <li><b><code>해결 방안 (Solution)</code></b>:
-    <ul>
-      <li><b>[단기 - MVP Stage]</b>: <i>(적용 완료) 저장 경로는 <code>사용자ID/기록ID</code>로 쓰고, 원래 파일명은 DB에 보관해 다운로드 시 복원.</i></li>
-      <li><b>[장기 - Scale-up Stage]</b>: <i>기록 1개에 여러 파일 첨부(버전 관리: 초안 → 최종본) 지원.</i></li>
-    </ul>
-  </li>
-</ul>
-
-<hr>
-
-<h4>4. [Sync] 여러 기기 동시 수정 시 충돌</h4>
-<ul>
-  <li><b><code>현상 (Problem)</code></b>: 맥북과 휴대폰에서 같은 기록을 거의 동시에 고치면 마지막 저장 내용만 남음.</li>
-  <li><b><code>원인 (Root Cause)</code></b>: 실시간 구독 없이 주기적 새로고침(3분) + 마지막 저장 우선(Last Write Wins) 방식.</li>
-  <li><b><code>해결 방안 (Solution)</code></b>:
-    <ul>
-      <li><b>[단기 - MVP Stage]</b>: <i>1인 사용 전제로 충돌 가능성 최소화, 저장 상태 표시(☁ 저장됨 / 저장 중 / 실패).</i></li>
-      <li><b>[장기 - Scale-up Stage]</b>: <i>Supabase Realtime 구독 + <code>updated_at</code> 비교로 충돌 감지 및 병합 안내.</i></li>
-    </ul>
-  </li>
-</ul>
-
-<hr>
-
-<h4>5. [Platform] Plash(WebView) 환경의 저장·로그인 유지 검증</h4>
-<ul>
-  <li><b><code>현상 (Problem)</code></b>: 배경화면 앱의 WebView는 일반 브라우저와 저장소가 분리되어 있어 로그인 유지 여부를 기기별로 확인해야 함.</li>
-  <li><b><code>원인 (Root Cause)</code></b>: macOS WebView의 저장소 정책이 앱마다 다름.</li>
-  <li><b><code>해결 방안 (Solution)</code></b>:
-    <ul>
-      <li><b>[단기 - MVP Stage]</b>: <i>데이터는 클라우드에 저장해 WebView 저장소와 무관하게 유지, 백업 JSON 내보내기 제공.</i></li>
-      <li><b>[장기 - Scale-up Stage]</b>: <i>Tauri 기반 macOS 네이티브 앱(로컬 폴더 저장 + 배경화면 레벨 창) 검토.</i></li>
-    </ul>
-  </li>
-</ul>
-
-<hr>
-<h4>6. [AI] Claude 런타임 의존 및 외부 AI API 연동</h4>
-<ul>
-  <li><b><code>현상 (Problem)</code></b>: 자동 분류·변환·자소서 초안 기능은 Claude 버전에서만 동작하고, 웹 버전에서는 사용할 수 없음.</li>
-  <li><b><code>원인 (Root Cause)</code></b>: Claude 아티팩트는 외부 API 호출이 막혀 있고, 웹 버전은 AI 키를 브라우저에 두면 노출 위험이 있음.</li>
-  <li><b><code>해결 방안 (Solution)</code></b>:
-    <ul>
-      <li><b>[단기 - MVP Stage]</b>: <i>AI 기능은 Claude 버전에서 제공, 웹 버전은 파일명 기반 자동 입력 유지.</i></li>
-      <li><b>[장기 - Scale-up Stage]</b>: <i>Supabase Edge Function에 API 키를 비밀값으로 두고 서버에서 AI 호출(사용자별 사용량 제한 포함).</i></li>
-    </ul>
-  </li>
-</ul>
-
-<hr>
-
-<h2>📁 Project Structure (프로젝트 구조)</h2>
-
-<pre><code>BubbleArchive/
-├── index.html              # 웹 버전 (화면 + 동작)
-├── config.js               # Supabase 주소 · 공개 키
-├── supabase/
-│   └── setup.sql           # 테이블 · RLS · 비공개 버킷 생성
+```
+├── index.html              웹 버전 (화면 + 동작)
+├── config.js               Supabase 주소 · 공개 키
+├── supabase/setup.sql      테이블 · RLS · 비공개 버킷 생성
 ├── claude-artifact/
-│   └── index.html          # Claude 버전 (홈 · AI 분류 · 자소서 스튜디오 · 커리어 라운지)
-├── images/                 # README 스크린샷
-├── .gitignore
-└── README.md</code></pre>
+│   └── index.html          Claude 버전 (홈 · AI 분류 · 자소서 스튜디오 · 커리어 라운지)
+├── docs/                   README에 쓰는 캡처 이미지
+└── .gitignore
+```
+
+HTML, CSS, JavaScript로만 만들어서 설치나 빌드가 필요 없어요. Three.js, pdf.js, jsPDF, mammoth와 Noto Sans KR 글꼴은 CDN에서 불러오므로 인터넷 연결이 필요해요.
+
+</details>
+
+<details>
+<summary><b>웹 버전 설치 (Supabase)</b></summary>
+
+`config.js`를 수정하지 않으면 브라우저에만 저장되는 **데모 모드**로 동작해요.
+
+1. [supabase.com](https://supabase.com)에서 New project를 만들어요 (Region: Northeast Asia (Seoul)).
+2. SQL Editor에 `supabase/setup.sql` 전체를 붙여넣고 Run을 눌러요.
+3. Authentication → Users → Add user로 내 계정을 만들고 (*Auto Confirm User* 체크), *Allow new users to sign up*은 꺼요.
+4. Project Settings → API Keys의 **Project URL**과 **anon(publishable) key**를 `config.js`에 넣어요.
+5. **Settings > Pages**에서 Source를 **Deploy from a branch**, 브랜치 **main**, 폴더 **/ (root)** 로 설정해요.
+
+⚠️ `service_role`(secret) 키는 절대 `config.js`에 넣지 마세요.
+
+</details>
+
+<details>
+<summary><b>내 컴퓨터에서 보기</b></summary>
+
+이 폴더에서 아래 명령을 실행한 뒤 http://localhost:8000 을 여세요.
+
+```bash
+python3 -m http.server 8000
+```
+
+</details>
+
+<details>
+<summary><b>한계와 다음 계획</b></summary>
+
+| 한계 | 지금은 | 다음에는 |
+| --- | --- | --- |
+| AI 기능은 Claude 버전에서만 동작 | 웹 버전은 파일명으로 유형·연도 추측 | Supabase Edge Function에 키를 두고 서버에서 AI 호출 |
+| Supabase 무료 플랜은 1주 미사용 시 정지 | 대시보드에서 Restore | 주기 실행(keep-alive) 또는 유료 전환 |
+| 파일 용량 (총 1GB · 파일당 50MB) | 큰 파일은 업로드 전 안내 | 업로드 전 자동 압축, 링크형 첨부 |
+| 여러 기기 동시 수정 | 마지막 저장 우선 | 실시간 구독 + 충돌 안내 |
+
+</details>
+
+## 만든 사람들
+
+| 이름 | 역할 |
+| --- | --- |
+| **유승빈** | 기획 · 프론트엔드 — 서비스 흐름과 화면 설계, 버블 아카이브·자소서 스튜디오·커리어 라운지 화면 구현 |
+| **김우주** | AI · 백엔드 · 프론트엔드 — 자동 분류·변환 AI, 자소서 초안 기능, API와 화면 연동 |
+| **노현석** | 백엔드 · 최적화 — 기록·파일 저장 서버와 DB, 개인정보 보호 구조, 성능 개선과 배포 |
+
+문의: beeny_45@naver.com
+
+---
+
+<sub>© 2026 버블 아카이브. <a href="https://threejs.org">Three.js</a>(MIT), <a href="https://mozilla.github.io/pdf.js/">pdf.js</a>(Apache-2.0), <a href="https://github.com/parallax/jsPDF">jsPDF</a>(MIT), <a href="https://github.com/mwilliamson/mammoth.js">mammoth</a>(BSD-2-Clause), <a href="https://fonts.google.com/noto/specimen/Noto+Sans+KR">Noto Sans KR</a>(SIL OFL 1.1)는 각 라이선스를 따릅니다. README 캡처의 기록은 예시 데이터예요.</sub>
