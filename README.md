@@ -1,14 +1,8 @@
 <div align="center">
 
-# 🫧 버블 아카이브
+<img src="docs/title.png" width="100%" alt="버블 아카이브 — 흩어진 대학생활 기록, 버블 하나에 모으자! 자소서·수상·대외활동·자격증·어학·프로젝트 기록을 연도와 유형별 버블로 정리하고, 쌓인 기록으로 자소서 초안까지 이어 주는 진로취업 아카이브">
 
-### 흩어진 대학생활 기록, 버블 하나에 모으자!
-
-자소서·수상·대외활동·자격증·어학·프로젝트 기록을 **연도와 유형별 버블**로 정리하고,<br>
-쌓인 기록으로 **자소서 초안**까지 이어 주는 **진로취업 아카이브**입니다.
-
-[![홈페이지 보기](https://img.shields.io/badge/홈페이지_보기-2F6BFF?style=for-the-badge)](https://seungbeenyoo.github.io/BubbleArchive/)
-[![문의하기](https://img.shields.io/badge/문의하기-141A2E?style=for-the-badge)](mailto:beeny_45@naver.com)
+<a href="https://seungbeenyoo.github.io/BubbleArchive/"><img src="docs/btn-home.png" height="44" alt="홈페이지 보기"></a>&nbsp;&nbsp;<a href="mailto:beeny_45@naver.com"><img src="docs/btn-contact.png" height="44" alt="문의하기"></a>
 
 ![HTML5](https://img.shields.io/badge/HTML5-D6E6FF?style=flat-square&logo=html5&logoColor=141A2E)
 ![CSS](https://img.shields.io/badge/CSS-D6E6FF?style=flat-square)
@@ -82,10 +76,6 @@
 - 링크를 다른 사람이 받아도 **내 기록은 보이지 않아요.**
 - 홈페이지 체험판은 기록을 **내 브라우저 안에만** 저장하고 서버로 보내지 않아요.
 - 이전 웹 버전은 Supabase의 행 단위 보안(RLS)과 **비공개 파일 저장소**를 써요.
-
-## 휴대폰에서도 잘 보여요
-
-<img src="docs/mobile.jpg" width="100%" alt="휴대폰에서 본 버블 아카이브 홈과 아카이브 화면">
 
 ## 참가 대회
 
